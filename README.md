@@ -42,7 +42,8 @@ focused on **trends, new releases, and perspectives** from an AI / ML / model st
 | 2026-08 | [August 2026](2026-08.en.md) |
 | 2026-09 | [September 2026](2026-09.en.md) |
 | 2026-10 | [October 2026](2026-10.en.md) |
-| 2026-11 | [November 2026 (through 11-21)](2026-11.en.md) |
+| 2026-11 | [November 2026](2026-11.en.md) |
+| 2026-12 | [December 2026 (through 12-12)](2026-12.en.md) |
 
 ## Topic Notes
 
